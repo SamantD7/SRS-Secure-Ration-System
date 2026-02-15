@@ -1,0 +1,107 @@
+[2026-01-23T03:21:44.853Z] [OTP-GEN] Generated for BEN_001: 525478 (Type: string)
+[2026-01-23T03:21:57.566Z] [OTP-VERIFY] Checking DB for: ID='BEN_001', OTP='525478' (Type: string)
+[2026-01-23T03:21:58.400Z] [OTP-VERIFY] Found 1 existing OTPs for user: [{"otp_id":35,"beneficiary_id":"BEN_001","otp_code":"525478","created_at":"2026-01-22T21:51:44.793Z","expires_at":"2026-01-22T22:01:44.793Z","used":false}]
+[2026-01-23T03:21:58.525Z] [OTP-VERIFY] Success for BEN_001
+[2026-01-23T03:21:58.647Z] [OTP-VERIFY] Checking DB for: ID='BEN_001', OTP='525478' (Type: string)
+[2026-01-23T03:21:58.762Z] [OTP-VERIFY] No OTPs found for user 'BEN_001'.
+[2026-01-23T03:21:58.878Z] [OTP-VERIFY-DEBUG] Full Table Dump: []
+[2026-01-23T03:21:58.995Z] [OTP-VERIFY] Failed for BEN_001. No match found (Expired or Wrong).
+[2026-01-23T03:24:09.740Z] [OTP-GEN] Generated for BEN_001: 696424 (Type: string)
+[2026-01-23T03:24:26.534Z] [OTP-VERIFY] Checking DB for: ID='BEN_001', OTP='696424' (Type: string)
+[2026-01-23T03:24:27.299Z] [OTP-VERIFY] Found 1 existing OTPs for user: [{"otp_id":36,"beneficiary_id":"BEN_001","otp_code":"696424","created_at":"2026-01-22T21:54:09.681Z","expires_at":"2026-01-22T22:04:09.681Z","used":false}]
+[2026-01-23T03:24:27.403Z] [OTP-VERIFY] Success for BEN_001
+[2026-01-23T03:24:49.274Z] [OTP-GEN] Generated for BEN_001: 336995 (Type: string)
+[2026-01-23T03:57:08.292Z] [OTP-GEN] Generated for BEN_001: 231717 (Type: string)
+[2026-01-23T03:57:40.203Z] [OTP-VERIFY] Checking DB for: ID='BEN_001', OTP='231717' (Type: string)
+[2026-01-23T03:57:40.896Z] [OTP-VERIFY] Found 1 existing OTPs for user: [{"otp_id":38,"beneficiary_id":"BEN_001","otp_code":"231717","created_at":"2026-01-22T22:27:08.176Z","expires_at":"2026-01-22T22:37:08.176Z","used":false}]
+[2026-01-23T03:57:40.999Z] [OTP-VERIFY] Success for BEN_001
+[2026-01-23T04:20:28.009Z] [OTP-GEN] Generated for BEN_001: 645610 (Type: string)
+[2026-01-23T04:21:02.915Z] [OTP-VERIFY] Checking DB for: ID='BEN_001', OTP='645610' (Type: string)
+[2026-01-23T04:21:03.609Z] [OTP-VERIFY] Found 1 existing OTPs for user: [{"otp_id":39,"beneficiary_id":"BEN_001","otp_code":"645610","created_at":"2026-01-22T22:50:27.872Z","expires_at":"2026-01-22T23:00:27.872Z","used":false}]
+[2026-01-23T04:21:03.706Z] [OTP-VERIFY] Success for BEN_001
+[2026-01-23T04:21:46.312Z] [OTP-GEN] Generated for BEN_001: 623388 (Type: string)
+[2026-01-23T04:54:49.719Z] [OTP-GEN] Generated for BEN_001: 227948 (Type: string)
+[2026-01-23T04:56:50.194Z] [OTP-GEN] Generated for BEN_002: 987401 (Type: string)
+[2026-01-23T05:01:21.723Z] [OTP-GEN] Generated for BEN_002: 243879 (Type: string)
+[2026-01-23T05:10:56.669Z] [OTP-GEN] Generated for BEN_001: 401516 (Type: string)
+[2026-01-23T05:11:06.565Z] [OTP-GEN] Generated for BEN_001: 883761 (Type: string)
+[2026-01-23T05:11:39.414Z] [OTP-VERIFY] Checking DB for: ID='BEN_002', OTP='883761' (Type: string)
+[2026-01-23T05:11:40.236Z] [OTP-VERIFY] Found 1 existing OTPs for user: [{"otp_id":43,"beneficiary_id":"BEN_002","otp_code":"243879","created_at":"2026-01-22T23:31:21.537Z","expires_at":"2026-01-22T23:41:21.537Z","used":false}]
+[2026-01-23T05:11:40.344Z] [OTP-VERIFY] Failed for BEN_002. No match found (Expired or Wrong).
+[2026-01-23T05:12:13.276Z] [OTP-GEN] Generated for BEN_002: 838749 (Type: string)
+[2026-01-23T05:12:37.560Z] [OTP-VERIFY] Checking DB for: ID='BEN_002', OTP='838749' (Type: string)
+[2026-01-23T05:12:39.398Z] [OTP-VERIFY] Found 1 existing OTPs for user: [{"otp_id":46,"beneficiary_id":"BEN_002","otp_code":"838749","created_at":"2026-01-22T23:42:12.968Z","expires_at":"2026-01-22T23:52:12.968Z","used":false}]
+[2026-01-23T05:12:39.607Z] [OTP-VERIFY] Success for BEN_002
+[2026-01-23T05:12:56.991Z] [OTP-GEN] Generated for BEN_002: 523851 (Type: string)
+[2026-01-23T05:38:29.753Z] [OTP-GEN] Generated for BEN_001: 615475 (Type: string)
+[2026-01-23T05:49:14.388Z] [OTP-GEN] Generated for BEN_001: 685178 (Type: string)
+[2026-01-23T05:51:07.036Z] [OTP-GEN] Generated for BEN_001: 901528 (Type: string)
+[2026-01-23T05:53:37.197Z] [OTP-GEN] Generated for BEN_001: 541471 (Type: string)
+[2026-01-23T05:54:00.449Z] [OTP-VERIFY] Checking DB for: ID='BEN_001', OTP='541471' (Type: string)
+[2026-01-23T05:54:01.231Z] [OTP-VERIFY] Found 1 existing OTPs for user: [{"otp_id":51,"beneficiary_id":"BEN_001","otp_code":"541471","created_at":"2026-01-23T00:23:36.931Z","expires_at":"2026-01-23T00:33:36.931Z","used":false}]
+[2026-01-23T05:54:01.335Z] [OTP-VERIFY] Success for BEN_001
+[2026-01-23T06:27:43.096Z] [OTP-GEN] Generated for BEN_001: 725175 (Type: string)
+[2026-01-23T06:31:44.659Z] [OTP-GEN] Generated for BEN_001: 334533 (Type: string)
+[2026-01-23T06:46:14.644Z] [OTP-GEN] Generated for BEN_002: 431246 (Type: string)
+[2026-01-23T06:46:47.197Z] [OTP-VERIFY] Checking DB for: ID='BEN_002', OTP='431246' (Type: string)
+[2026-01-23T06:46:47.913Z] [OTP-VERIFY] Found 1 existing OTPs for user: [{"otp_id":56,"beneficiary_id":"BEN_002","otp_code":"431246","created_at":"2026-01-23T01:16:14.305Z","expires_at":"2026-01-23T01:26:14.305Z","used":false}]
+[2026-01-23T06:46:48.018Z] [OTP-VERIFY] Success for BEN_002
+[2026-01-23T06:47:09.426Z] [OTP-GEN] Generated for BEN_002: 273760 (Type: string)
+[2026-01-23T06:47:52.411Z] [OTP-VERIFY] Checking DB for: ID='BEN_002', OTP='273760' (Type: string)
+[2026-01-23T06:47:53.196Z] [OTP-VERIFY] Found 1 existing OTPs for user: [{"otp_id":57,"beneficiary_id":"BEN_002","otp_code":"273760","created_at":"2026-01-23T01:17:09.104Z","expires_at":"2026-01-23T01:27:09.104Z","used":false}]
+[2026-01-23T06:47:53.309Z] [OTP-VERIFY] Success for BEN_002
+[2026-01-23T06:48:14.107Z] [OTP-GEN] Generated for BEN_002: 362562 (Type: string)
+[2026-01-23T06:48:27.695Z] [OTP-GEN] Generated for BEN_002: 413749 (Type: string)
+[2026-01-23T07:57:37.778Z] [OTP-GEN] Generated for BEN_001: 870674 (Type: string)
+[2026-01-23T07:58:50.308Z] [OTP-GEN] Generated for BEN_001: 871824 (Type: string)
+[2026-01-23T07:58:55.806Z] [OTP-GEN] Generated for BEN_001: 502817 (Type: string)
+[2026-01-23T07:59:11.865Z] [OTP-VERIFY] Checking DB for: ID='BEN_001', OTP='502817' (Type: string)
+[2026-01-23T07:59:13.113Z] [OTP-VERIFY] Found 1 existing OTPs for user: [{"otp_id":62,"beneficiary_id":"BEN_001","otp_code":"502817","created_at":"2026-01-23T02:28:55.439Z","expires_at":"2026-01-23T02:38:55.439Z","used":false}]
+[2026-01-23T07:59:13.219Z] [OTP-VERIFY] Success for BEN_001
+[2026-01-23T08:00:52.167Z] [OTP-GEN] Generated for BEN_002: 547125 (Type: string)
+[2026-01-23T08:01:46.908Z] [OTP-VERIFY] Checking DB for: ID='BEN_002', OTP='547125' (Type: string)
+[2026-01-23T08:01:48.776Z] [OTP-VERIFY] Found 1 existing OTPs for user: [{"otp_id":66,"beneficiary_id":"BEN_002","otp_code":"547125","created_at":"2026-01-23T02:30:50.571Z","expires_at":"2026-01-23T02:40:50.571Z","used":false}]
+[2026-01-23T08:01:49.071Z] [OTP-VERIFY] Success for BEN_002
+[2026-01-23T08:02:20.105Z] [OTP-GEN] Generated for BEN_001: 853982 (Type: string)
+[2026-01-23T08:29:01.274Z] [OTP-GEN] Generated for BEN_001: 494159 (Type: string)
+[2026-01-23T08:29:07.538Z] [OTP-GEN] Generated for BEN_001: 406597 (Type: string)
+[2026-01-23T08:29:29.509Z] [OTP-VERIFY] Checking DB for: ID='BEN_001', OTP='406597' (Type: string)
+[2026-01-23T08:29:31.107Z] [OTP-VERIFY] Found 1 existing OTPs for user: [{"otp_id":70,"beneficiary_id":"BEN_001","otp_code":"406597","created_at":"2026-01-23T02:59:06.838Z","expires_at":"2026-01-23T03:09:06.838Z","used":false}]
+[2026-01-23T08:29:31.413Z] [OTP-VERIFY] Success for BEN_001
+[2026-01-23T08:38:53.698Z] [OTP-GEN] Generated for BEN_001: 104600 (Type: string)
+[2026-01-27T18:07:12.192Z] [OTP-GEN] Generated for BEN_001: 240741 (Type: string)
+[2026-01-27T18:07:16.711Z] [OTP-GEN] Generated for BEN_001: 682430 (Type: string)
+[2026-01-27T18:07:24.858Z] [OTP-GEN] Generated for BEN_001: 742555 (Type: string)
+[2026-01-29T09:43:26.869Z] [ADMIN-TRIGGER] OTP for BEN_RECEIPT_TEST (Mobile: null): 731514
+[2026-01-29T09:58:38.298Z] [ADMIN-TRIGGER] OTP for SPHH 6575919008 (Mobile: 8439371038): 590152
+[2026-01-29T10:04:56.064Z] [ADMIN-TRIGGER] OTP for BEN_001 (Mobile: null): 807997
+[2026-01-29T19:58:47.539Z] [ADMIN-TRIGGER] OTP for VERIFY_RC_999 (Mobile: 9123456780): 637464
+[2026-01-29T20:11:16.087Z] [OTP-GEN] Generated for BEN_001: 225797 (Type: string)
+[2026-01-29T20:24:08.532Z] [OTP-GEN] Generated for TEST_RC_612017: 822108 (Type: string)
+[2026-01-29T20:24:51.915Z] [ADMIN-TRIGGER] OTP for TEST_RC_612017 (Mobile: 7037198819): 773513
+[2026-01-29T20:27:31.392Z] [ADMIN-TRIGGER] OTP for TEST_RC_612017 (Mobile: 7037198819): 979321
+[2026-01-29T20:36:28.081Z] [ADMIN-TRIGGER] OTP for TEST_OTP_USER (Mobile: 9999999999): 254712
+[2026-01-29T20:40:01.895Z] [ADMIN-TRIGGER] OTP for TEST_RC_612017 (Mobile: 7037198819): 364652
+[2026-01-29T20:45:15.144Z] [ADMIN-TRIGGER] OTP for TEST_RC_612017 (Mobile: 7037198819): 309623
+[2026-01-29T20:47:05.326Z] [OTP-VERIFY] Success for TEST_RC_612017
+[2026-01-29T20:47:57.167Z] [ADMIN-TRIGGER] OTP for TEST_RC_612017 (Mobile: 7037198819): 975789
+[2026-01-29T20:48:09.944Z] [ADMIN-TRIGGER] OTP for TEST_RC_612017 (Mobile: 7037198819): 898994
+[2026-01-29T20:48:49.678Z] [ADMIN-TRIGGER] OTP for TEST_RC_612017 (Mobile: 7037198819): 810597
+[2026-01-29T20:49:59.477Z] [ADMIN-TRIGGER] OTP for BEN_001 (Mobile: null): 980444
+[2026-01-29T20:50:30.744Z] [OTP-VERIFY] Success for BEN_001
+[2026-01-29T21:17:55.670Z] [ADMIN-TRIGGER] OTP for BEN_001 (Mobile: null): 893770
+[2026-01-29T21:18:46.603Z] [OTP-VERIFY] Success for BEN_001
+[2026-01-29T21:33:15.518Z] [ADMIN-TRIGGER] OTP for BEN_001 (Mobile: null): 340312
+[2026-01-29T21:39:14.272Z] [ADMIN-TRIGGER] OTP for BEN_001 (Mobile: null): 714373
+[2026-01-29T21:40:07.822Z] [OTP-VERIFY] Success for BEN_001
+[2026-01-29T21:41:55.756Z] [ADMIN-TRIGGER] OTP for BEN_001 (Mobile: null): 517980
+[2026-01-29T21:42:12.410Z] [OTP-VERIFY] Success for BEN_001
+[2026-01-29T21:43:15.424Z] [OTP-VERIFY] Failed for BEN_001. No match found (Expired or Wrong).
+[2026-01-29T21:45:47.977Z] [ADMIN-TRIGGER] OTP for BEN_001 (Mobile: null): 305102
+[2026-01-29T21:46:00.349Z] [OTP-VERIFY] Success for BEN_001
+[2026-01-30T05:10:31.514Z] [ADMIN-TRIGGER] OTP for BEN_001 (Mobile: null): 205166
+[2026-01-30T05:10:52.610Z] [OTP-VERIFY] Success for BEN_001
+[2026-01-30T05:19:13.371Z] [ADMIN-TRIGGER] OTP for BEN_001 (Mobile: null): 298069
+[2026-01-30T05:19:40.185Z] [OTP-VERIFY] Success for BEN_001
+[2026-01-30T05:28:24.696Z] [ADMIN-TRIGGER] OTP for BEN_001 (Mobile: null): 203463
+[2026-01-30T05:28:52.773Z] [OTP-VERIFY] Success for BEN_001
